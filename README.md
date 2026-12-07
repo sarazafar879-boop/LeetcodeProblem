@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0204-count-primes) |
 | [0415-add-strings](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0415-add-strings) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0079-word-search) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0043-multiply-strings) |
 | [0415-add-strings](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0415-add-strings) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Dynamic Programming
