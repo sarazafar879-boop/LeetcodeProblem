@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0069-sqrtx) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0008-string-to-integer-atoi) |
+| [0012-integer-to-roman](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sarazafar879-boop/LeetcodeProblem/tree/master/0142-linked-list-cycle-ii) |
